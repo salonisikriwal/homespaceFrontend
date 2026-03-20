@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HomeSpace ~ Saloni Sikriwal</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- bootstrap icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <script src="app.js" defer></script>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="100" tabindex="0">
+
+  <nav id="mainNav" class="navbar navbar-expand-lg fixed-top transparent">
+    <div class="container">
+      <a class="navbar-brand brand" href="#home">~HomeSpace</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent" aria-controls="navContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navContent">
+        <ul class="navbar-nav ms-auto gap-lg-2">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#shop">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact Us</a></li>
+          <a href="cart.html" class="hs-cart-btn" id="hs-cart-btn" aria-label="Open cart" style="position:relative; margin-left:12px; display:inline-flex; align-items:center; gap:6px;">
+  <i class="bi bi-cart3 hs-cart-icon"></i>
+  <span id="hs-cart-badge" class="hs-cart-badge" style="position:absolute; top:-4px; right:-4px; background:#f3a873; color:#1f120c; min-width:18px; height:18px; padding:0 6px; border-radius:999px; font-size:.75rem; font-weight:700; display:inline-flex; align-items:center; justify-content:center;">0</span>
+</a>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- hero -->
+  <header id="home" class="hero container-fluid px-0">
+    <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="2000" data-bs-pause="hover">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="https://interiorthemes.com/wp-content/uploads/2023/11/gray-floors-and-dusty-rose-walls-600x600.png" alt="Modern living room">
+        </div>
+        <div class="carousel-item">
+          <img src="https://img.freepik.com/premium-photo/cozy-living-room-with-pink-couch-modern-coffee-table-generative-ai_410516-64620.jpg" alt="Cozy sofa">
+        </div>
+        <div class="carousel-item">
+          <img src="https://img.freepik.com/premium-photo/pink-living-room-with-sofa-table-with-plant-it_798031-2.jpg" alt="Home decor">
+        </div>
+      </div>
+      <button  class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button  class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content text-center">
+      <h1 class="hero-title">Elevate your living space</h1>
+      <p class="hero-sub">From everyday to extraordinary, discover furniture that blends comfort with style.</p>
+      <div class="d-flex gap-2 justify-content-center">
+        <a href="#shop" class="btn btn-accent">Shop Collection</a>
+        <a href="#about" class="btn btn-outline-light rounded-pill px-4">Learn More</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- stats -->
+  <section class="stats-strip container">
+    <div class="row g-3">
+      <div class="col-6 col-md-3">
+        <div class="stats-card">
+          <i class="bi bi-award fs-4 text-warning"></i>
+          <div>
+            <div class="stat-num">8+ yrs</div>
+            <div class="stat-label">Experience</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="stats-card">
+          <i class="bi bi-box-seam fs-4 text-primary"></i>
+          <div>
+            <div class="stat-num">15k+</div>
+            <div class="stat-label">Furniture sold</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="stats-card">
+          <i class="bi bi-shop fs-4 text-success"></i>
+          <div>
+            <div class="stat-num">5</div>
+            <div class="stat-label">Open stores</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="stats-card">
+          <i class="bi bi-stars fs-4 text-danger"></i>
+          <div>
+            <div class="stat-num">4.8</div>
+            <div class="stat-label">Avg. rating</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- page -->
+  <main class="page-wrap container">
+    <div class="row g-4">
+      <div class="col-lg-9">
+<!-- about -->
+<section id="about" class="reveal">
+  <div class="soft-card">
+    <div class="row g-4 align-items-center">
+      <div class="col-md-6">
+
+        <!-- about-carousel -->
+        <div id="aboutCarousel" class="carousel slide carousel-fade about-carousel"
+             data-bs-ride="carousel"
+             data-bs-interval="3000"
+             data-bs-pause="false">
+          <div class="carousel-inner rounded-3 overflow-hidden">
+            <!-- slide 1-->
+            <div class="carousel-item active">
+              <img class="w-100 about-img"
+                   src="https://www.thepinkstuff.com/uploads/pinkstuff-sub/living-room.png"
+                   alt="About image 1">
+            </div>
+            <!-- slide 2 -->
+            <div class="carousel-item">
+              <img class="w-100 about-img"
+                   src="https://tse2.mm.bing.net/th/id/OIP.gc18EbmScn0fxQFSS9PvzgHaE_?cb=defcache2defcache=1&w=768&h=517&rs=1&pid=ImgDetMain&o=7&rm=3"
+                   alt="About image 2">
+            </div>
+            <!-- slide 3 -->
+            <div class="carousel-item">
+              <img class="w-100 about-img"
+                   src="https://tse4.mm.bing.net/th/id/OIP.19J6l1OgrXkgS5O2qbuFegHaGC?cb=defcache2defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3"
+                   alt="About image 3">
+            </div>
+          </div>
+          <div class="carousel-indicators position-static mt-2">
+            <button type="button" data-bs-target="#aboutCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#aboutCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#aboutCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+          </div>
+        </div>
+
+      </div>
+      <div class="col-md-6">
+        <span class="chip mb-2 d-inline-block">About Us</span>
+        <h2 class="section-title">We make your house feel cozy and stylish</h2>
+        <p class="muted mb-3">
+          Our curated collection mixes warm textures, calm colors, and ergonomic design,
+          so every room feels relaxing and functional. From sofas to lighting, we focus on
+          materials that last and designs that never go out of style.
+        </p>
+        <a href="#shop" class="btn btn-dark rounded-pill px-4">Browse Bestsellers</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+        <!-- shop -->
+        <section id="shop" class="mt-4 reveal">
+          <div class="d-flex align-items-center justify-content-between mb-3">
+            <h2 class="section-title m-0">Featured Furniture</h2>
+            <a href="#" class="text-decoration-none fw-semibold">View all <i class="bi bi-arrow-right"></i></a>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-sm-6 col-xl-4">
+              <div class="card product-card">
+                <div class="product-img-wrap">
+                  <img src="https://www.julian-joseph.com/wp-content/uploads/2020/05/UK-EV100PN-3-scaled.jpg" alt="Arm chair">
+                  <span class="sale-badge">70% OFF</span>
+                </div>
+                <div class="card-body">
+                  <h5 class="card-title mb-1" data-id="aria-arm-chair">Aria Arm Chair</h5>
+                  <p class="muted small mb-2">Soft velvet • Blush Pink</p>
+                  <div class="d-flex align-items-center justify-content-between">
+                    <div class="d-flex align-items-baseline gap-2">
+                      <span class="price">₹3,999</span>
+                      <span class="old">₹12,999</span>
+                    </div>
+                    <div class="product-cta"></div>
+                    <button class="btn btn-sm btn-accent">Add to Cart</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-sm-6 col-xl-4">
+              <div class="card product-card">
+                <div class="product-img-wrap">
+                  <img src="data:image/webp;base64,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" alt="Lamp">
+                </div>
+                <div class="card-body">
+                  <h5 class="card-title mb-1" data-id="salt-lamp">Salt Lamp</h5>
+                  <p class="muted small mb-2">Matte brass • Warm glow</p>
+                  <div class="d-flex align-items-center justify-content-between">
+                    <div class="d-flex align-items-baseline gap-2">
+                      <span class="price">₹1,499</span>
+                      <span class="old">₹2,299</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-sm-6 col-xl-4">
+              <div class="card product-card">
+                <div class="product-img-wrap">
+                  <img src="https://img.freepik.com/premium-photo/pink-sofa-stands-against-white-wall-3d-rendering_724548-83214.jpg" alt="Sofa">
+                </div>
+                <div class="card-body">
+                  <h5 class="card-title mb-1"data-id="luna-sofa">Luna Sofa</h5>
+                  <p class="muted small mb-2">Blush Pink • 3 seater</p>
+                  <div class="d-flex align-items-center justify-content-between">
+                    <div class="d-flex align-items-baseline gap-2">
+                      <span class="price">₹24,999</span>
+                      <span class="old">₹29,999</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="benefits" class="soft-card mt-4">
+            <div class="row g-3">
+              <div class="col-6 col-md-3">
+                <div class="d-flex align-items-center gap-2">
+                  <i class="bi bi-truck fs-4 text-success"></i>
+                  <div>
+                    <div class="fw-bold small">Free shipping</div>
+                    <div class="muted small">Orders over ₹999</div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-6 col-md-3">
+                <div class="d-flex align-items-center gap-2">
+                  <i class="bi bi-arrow-counterclockwise fs-4 text-primary"></i>
+                  <div>
+                    <div class="fw-bold small">Easy returns</div>
+                    <div class="muted small">Within 10 days</div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-6 col-md-3">
+                <div class="d-flex align-items-center gap-2">
+                  <i class="bi bi-shield-check fs-4 text-warning"></i>
+                  <div>
+                    <div class="fw-bold small">Secure payment</div>
+                    <div class="muted small">UPI / Cards</div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-6 col-md-3">
+                <div class="d-flex align-items-center gap-2">
+                  <i class="bi bi-gift fs-4 text-danger"></i>
+                  <div>
+                    <div class="fw-bold small">Gift wrap</div>
+                    <div class="muted small">On request</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </section>
+
+        <!-- contact -->
+        <section id="contact" class="mt-4 reveal">
+          <div class="soft-card">
+            <div class="row g-3 align-items-center">
+              <div class="col-lg-7">
+                <h2 class="section-title">Stay in the loop</h2>
+                <p class="muted">Get decor tips, new arrivals, and exclusive offers straight to your inbox.</p>
+                <form class="row g-2">
+                  <div class="col-md-8">
+                    <input type="email" class="form-control form-control-lg rounded-pill" placeholder="Enter your email">
+                  </div>
+                  <div class="col-md-4 d-grid">
+                    <button class="btn btn-accent btn-lg">Subscribe</button>
+                  </div>
+                </form>
+              </div>
+              <div class="col-lg-5">
+                <div class="d-flex gap-3 align-items-center">
+                  <i class="bi bi-telephone-plus fs-3"></i>
+                  <div>
+                    <div class="fw-bold">Customer Care</div>
+                    <div class="muted">+91 9339200291 | saloni@gmail.com</div>
+                  </div>
+                </div>
+                <div class="d-flex gap-3 align-items-center mt-3">
+                  <i class="bi bi-geo-alt fs-3"></i>
+                  <div>
+                    <div class="fw-bold">Visit our store</div>
+                    <div class="muted">Sector 144, Noida, Uttar Pradesh</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- right rail -->
+      <aside class="col-lg-3 ">
+        <div class="right-rail">
+          <div class="rail-card mb-3">
+            <div class="d-flex align-items-center justify-content-between mb-2">
+              <strong>Quick Picks</strong>
+              <a href="#shop" class="small text-decoration-none">See all</a>
+            </div>
+
+            <div class="mini-product">
+              <img src="https://img.freepik.com/free-photo/digital-art-light-lamp-design_23-2151123979.jpg?semt=ais_hybrid" alt="Lamp">
+              <div>
+                <div class="fw-semibold">Amber Lamp</div>
+                <div class="muted small">₹1,299</div>
+              </div>
+              <span class="dot" title="In stock"></span>
+            </div>
+
+            <div class="mini-product">
+              <img src="https://tse1.mm.bing.net/th/id/OIP.vU4qNZcckKWvdcOH9zw4MwHaJD?cb=defcache2defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Chair">
+              <div>
+                <div class="fw-semibold">Blush Chair</div>
+                <div class="muted small">₹3,499</div>
+              </div>
+              <span class="dot" title="In stock"></span>
+            </div>
+
+            <div class="mini-product">
+              <img src="https://tse4.mm.bing.net/th/id/OIP.PJw4antXkDXOFIWqgtqIjgHaHa?cb=defcache2defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Sofa mini">
+              <div>
+                <div class="fw-semibold">Cedar Sofa</div>
+                <div class="muted small">₹22,999</div>
+              </div>
+              <span class="dot" title="In stock"></span>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </div>
+    </div>
+  </main>
+  <!-- footer -->
+  <footer class="footer mt-5 pt-4 pb-3">
+    <div class="container">
+      <div class="row g-3 align-items-center">
+        <div class="col-md-6">
+          <div class="d-flex align-items-center gap-2">
+            <i class="bi bi-flower3"></i>
+            <strong>HomeSpace</strong>
+            <span class="muted">• Live beautifully</span>
+          </div>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <a href="#" class="me-2 text-decoration-none"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="me-2 text-decoration-none"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="text-decoration-none"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
+
+
+
+<!-- <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script> -->
